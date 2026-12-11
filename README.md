@@ -49,7 +49,7 @@
 ## Как запустить
 
 ```bash
-git clone <ссылка-на-репозиторий>
+git clone https://github.com/iamirena/HSE_2_GPS_Analysis
 cd <папка-репозитория>
 pip install -r requirements.txt
 jupyter notebook Google_Play_Project.ipynb
@@ -72,4 +72,4 @@ CSV-файлы должны лежать в одной папке с ноутб�
 
 ## Видео-защита
 
-Скринкаст: <ссылка на скринкаст>
+Скринкаст: https://disk.360.yandex.ru/d/HgbimEk6nN09fg
